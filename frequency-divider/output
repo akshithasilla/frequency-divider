@@ -1,0 +1,7 @@
+Time=0  | CLK=0 | Reset=1 | Divided_CLK=0
+Time=10 | CLK=0 | Reset=0 | Divided_CLK=0
+Time=15 | CLK=1 | Reset=0 | Divided_CLK=1
+Time=20 | CLK=0 | Reset=0 | Divided_CLK=1
+Time=25 | CLK=1 | Reset=0 | Divided_CLK=0
+Time=30 | CLK=0 | Reset=0 | Divided_CLK=0
+Time=35 | CLK=1 | Reset=0 | Divided_CLK=1
